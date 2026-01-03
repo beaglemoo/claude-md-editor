@@ -1,0 +1,12 @@
+# Build artifacts
+.build/
+*.app
+
+# Xcode
+xcuserdata/
+*.xcscmblueprint
+*.xccheckout
+DerivedData/
+
+# OS files
+.DS_Store
